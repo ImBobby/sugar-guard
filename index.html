@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <link rel="icon" href="data:," />
+    <title>Sugar Guard • Sugar Meadow</title>
+    <script type="module" crossorigin src="/sugar-guard/assets/index-BD4D5xRh.js"></script>
+    <link rel="stylesheet" crossorigin href="/sugar-guard/assets/index-DWseVYhz.css">
+  </head>
+  <body>
+    <div id="title">
+      <div class="welcome">
+        <div id="friends"></div>
+        <h1>Sugar <b>Guard</b></h1>
+        <p>Protect the picnic basket!</p>
+        <button id="play">▶ &nbsp; Play</button>
+      </div>
+    </div>
+    <main inert>
+      <header>
+        <h1>
+          <span id="mark"></span><span>Sugar <b>Guard</b></span>
+        </h1>
+        <div id="stats">
+          <div aria-label="Hearts">
+            <svg viewBox="0 0 40 40">
+              <path
+                d="M20 35C-15 12 10 -4 20 10C30 -4 55 12 20 35Z"
+                stroke="#a63e56"
+                fill="#ff6286"
+                stroke-width="3"
+              />
+              <path
+                d="M9 15q0-4 4-4"
+                fill="none"
+                stroke="white"
+                stroke-width="3"
+                stroke-linecap="round"
+              /></svg
+            ><span id="hearts"></span>
+          </div>
+          <div aria-label="Sugar Drops">
+            <svg viewBox="0 0 40 40">
+              <path
+                d="M20 2Q48 35 20 37Q-8 35 20 2Z"
+                stroke="#d88527"
+                fill="#ffcb3e"
+                stroke-width="3"
+              />
+              <path
+                d="M13 23l3-6"
+                stroke="white"
+                stroke-width="4"
+                stroke-linecap="round"
+              /></svg
+            ><span id="sugar"></span>
+          </div>
+          <div>
+            <svg viewBox="0 0 40 40">
+              <path
+                d="M8 36V5Q15 0 23 6Q30 10 35 6V24Q29 28 21 24Q14 20 8 23"
+                fill="#b49bf7"
+                stroke="#695092"
+                stroke-width="3"
+                stroke-linejoin="round"
+              /></svg
+            >Wave <span id="wave"></span>
+          </div>
+        </div>
+        <nav>
+          <button id="speed" aria-label="Toggle speed">1×</button
+          ><button id="pause" aria-label="Pause"><i></i><i></i></button>
+        </nav>
+      </header>
+      <section>
+        <div id="board">
+          <div id="map"></div>
+          <div id="canvas"></div>
+          <div id="targets"></div>
+        </div>
+        <aside>
+          <h2>Sugar Meadow</h2>
+          <div id="menu"></div>
+          <button id="start"></button>
+        </aside>
+      </section>
+    </main>
+    <dialog>
+      <div id="face"></div>
+      <h3></h3>
+      <p></p>
+      <button id="again"></button>
+    </dialog>
+  </body>
+</html>
