@@ -7,21 +7,24 @@
       content="width=device-width, initial-scale=1, viewport-fit=cover"
     />
     <link rel="icon" href="data:," />
-    <title>Sugar Guard • Sugar Meadow</title>
-    <script type="module" crossorigin src="/sugar-guard/assets/index-knAwiuRs.js"></script>
-    <link rel="stylesheet" crossorigin href="/sugar-guard/assets/index-4Hcj0B4C.css">
+    <title>Sugar Guard</title>
+    <script type="module" crossorigin src="/sugar-guard/assets/index-DACSYb8r.js"></script>
+    <link rel="stylesheet" crossorigin href="/sugar-guard/assets/index-DpNbqAlu.css">
   </head>
   <body>
     <div id="title">
       <div class="welcome">
         <div id="friends"></div>
         <h1>Sugar <b>Guard</b></h1>
-        <p>Protect the picnic basket!</p>
-        <button id="play">▶ &nbsp; Play</button>
+      </div>
+      <div class="chooser">
+        <h2 id="count"></h2>
+        <div id="stages"></div>
+        <button id="help">How to play</button>
       </div>
       <span id="version"></span>
     </div>
-    <main inert>
+    <main hidden>
       <header>
         <h1>
           <span id="mark"></span><span>Sugar <b>Guard</b></span>
@@ -90,12 +93,41 @@
         </aside>
       </section>
     </main>
-    <dialog>
+    <dialog id="result">
       <div id="face"></div>
       <h3></h3>
       <p></p>
       <button id="next" hidden>Next stage · Mint Falls</button>
       <button id="again"></button>
+      <button id="home"></button>
+    </dialog>
+    <dialog id="guide" aria-labelledby="instructions">
+      <form method="dialog">
+        <h3 id="instructions">How to play</h3>
+        <button aria-label="Close guide">×</button>
+      </form>
+      <p>
+        Protect the picnic basket through five waves. Keep at least one heart to
+        win!
+      </p>
+      <ol>
+        <li>
+          Tap a + pad and Berry Bunny in either order. You start with 150 Sugar
+          Drops.
+        </li>
+        <li>
+          Tap Start Wave. Your defenders fire on their own. Beat enemies to earn
+          more drops.
+        </li>
+        <li>
+          Tap a defender to see its range and upgrade it up to level 3. You can
+          build during waves too!
+        </li>
+      </ol>
+      <h2>Defenders</h2>
+      <div id="defenders"></div>
+      <h2>Enemies</h2>
+      <div id="enemies"></div>
     </dialog>
   </body>
 </html>
