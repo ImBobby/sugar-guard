@@ -8,8 +8,8 @@
     />
     <link rel="icon" href="data:," />
     <title>Sugar Guard</title>
-    <script type="module" crossorigin src="/sugar-guard/assets/index-D3UVbJxh.js"></script>
-    <link rel="stylesheet" crossorigin href="/sugar-guard/assets/index-DGAQz-M6.css">
+    <script type="module" crossorigin src="/sugar-guard/assets/index-BrC-Q92c.js"></script>
+    <link rel="stylesheet" crossorigin href="/sugar-guard/assets/index-q-igMF7Y.css">
   </head>
   <body>
     <div id="title">
@@ -24,10 +24,31 @@
           <button id="nextPage" aria-label="More stages">›</button>
         </div>
         <div id="stages"></div>
-        <button id="help">How to play</button>
+        <div class="home-actions">
+          <button id="help">How to play</button>
+          <button id="settingsButton" aria-haspopup="dialog">Settings</button>
+        </div>
       </div>
       <span id="version"></span>
     </div>
+    <dialog id="settings" aria-labelledby="settingsTitle">
+      <form method="dialog">
+        <button class="close" aria-label="Close settings">×</button>
+        <h3 id="settingsTitle">Settings</h3>
+        <fieldset>
+          <legend>Game view</legend>
+          <label>
+            <span id="classicPreview" aria-hidden="true"></span>
+            <input type="radio" name="view" value="2d" /> 2D Classic
+          </label>
+          <label>
+            <span id="tiltedPreview" aria-hidden="true"></span>
+            <input type="radio" name="view" value="2.5d" /> 2.5D Tilted
+          </label>
+        </fieldset>
+        <button class="done">Done</button>
+      </form>
+    </dialog>
     <main hidden>
       <header>
         <h1>
