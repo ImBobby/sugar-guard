@@ -8,8 +8,8 @@
     />
     <link rel="icon" href="data:," />
     <title>Sugar Guard</title>
-    <script type="module" crossorigin src="/sugar-guard/assets/index-tdCvTERM.js"></script>
-    <link rel="stylesheet" crossorigin href="/sugar-guard/assets/index-Dvil1WX7.css">
+    <script type="module" crossorigin src="/sugar-guard/assets/index-D1FWFy7a.js"></script>
+    <link rel="stylesheet" crossorigin href="/sugar-guard/assets/index-Ci5tSO1l.css">
   </head>
   <body>
     <div id="title">
@@ -50,10 +50,8 @@
       </form>
     </dialog>
     <main hidden>
+      <div id="scenery"></div>
       <header>
-        <h1>
-          <span id="mark"></span><span>Sugar <b>Guard</b></span>
-        </h1>
         <div id="stats">
           <div aria-label="Strawberries">
             <svg id="strawberryIcon" viewBox="0 0 44 44" aria-hidden="true"></svg>
@@ -85,7 +83,7 @@
                 stroke-linejoin="round"
               />
             </svg>
-            <span id="stageNumber"></span> · Wave <span id="wave"></span>
+            <span id="stageNumber"></span><span id="stage"></span> · Wave <span id="wave"></span>
           </div>
         </div>
         <nav>
@@ -99,12 +97,11 @@
           <div id="canvas"></div>
           <div id="targets"></div>
         </div>
-        <aside>
-          <h2 id="stage">Sugar Meadow</h2>
-          <div id="menu"></div>
-          <button id="start"></button>
-        </aside>
       </section>
+      <aside>
+        <div id="menu"></div>
+        <button id="start"></button>
+      </aside>
     </main>
     <dialog id="result">
       <div id="face"></div>
