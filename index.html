@@ -11,8 +11,8 @@
     <link rel="icon" href="/sugar-guard/icons/icon-192.png" />
     <link rel="apple-touch-icon" href="/sugar-guard/icons/apple-touch-icon.png" />
     <title>Sugar Guard</title>
-    <script type="module" crossorigin src="/sugar-guard/assets/index-CZ-vYi0i.js"></script>
-    <link rel="stylesheet" crossorigin href="/sugar-guard/assets/index-CCcDSJWy.css">
+    <script type="module" crossorigin src="/sugar-guard/assets/index-BP3q2OQN.js"></script>
+    <link rel="stylesheet" crossorigin href="/sugar-guard/assets/index-CU2il7yY.css">
   </head>
   <body>
     <div id="title">
@@ -26,7 +26,8 @@
           <div id="stages"></div>
         </div>
         <div class="home-actions">
-          <button id="help">How to play</button>
+          <button id="help" aria-haspopup="dialog">How to play</button>
+          <button id="encyclopediaButton" aria-haspopup="dialog">Encyclopedia</button>
           <button id="settingsButton" aria-haspopup="dialog">Settings</button>
         </div>
       </div>
@@ -112,7 +113,7 @@
       <button id="again"></button>
       <button id="home"></button>
     </dialog>
-    <dialog id="guide" aria-labelledby="instructions">
+    <dialog class="reference" id="guide" aria-labelledby="instructions">
       <form method="dialog">
         <h3 id="instructions">How to play</h3>
         <button aria-label="Close guide">×</button>
@@ -141,15 +142,25 @@
           more drops.
         </li>
         <li>
-          Tap a defender to see its range and upgrade it up to level 3. You can
-          build during waves too!
+          Tap a defender to see its range and upgrade it, even during waves.
+          Stages 1–14 let you reach level 3. Level 4 unlocks on stage 15.
+          From stage 21, tap Evolve to reach level 5 and gain a special attack.
+          Replaying a stage keeps its original level limit.
         </li>
         <li>
           Tap Demolish to free the pad and get back a quarter of the original
           cost. Upgrades don't count toward the refund.
         </li>
       </ol>
+      <p>Open the Encyclopedia on the home screen for upgrade costs, special attacks and enemy rewards.</p>
+    </dialog>
+    <dialog class="reference" id="encyclopedia" aria-labelledby="encyclopediaTitle">
+      <form method="dialog">
+        <h3 id="encyclopediaTitle">Encyclopedia</h3>
+        <button aria-label="Close encyclopedia">×</button>
+      </form>
       <h2>Defenders</h2>
+      <p>Level 4 unlocks on stage 15. From stage 21, each defender can evolve at level 5.</p>
       <div id="defenders"></div>
       <h2>Enemies</h2>
       <div id="enemies"></div>
