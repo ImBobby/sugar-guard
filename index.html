@@ -11,8 +11,8 @@
     <link rel="icon" href="/sugar-guard/icons/icon-192.png" />
     <link rel="apple-touch-icon" href="/sugar-guard/icons/apple-touch-icon.png" />
     <title>Sugar Guard</title>
-    <script type="module" crossorigin src="/sugar-guard/assets/index-BP3q2OQN.js"></script>
-    <link rel="stylesheet" crossorigin href="/sugar-guard/assets/index-CU2il7yY.css">
+    <script type="module" crossorigin src="/sugar-guard/assets/index-B2HBhL1o.js"></script>
+    <link rel="stylesheet" crossorigin href="/sugar-guard/assets/index-Bfn6zoGZ.css">
   </head>
   <body>
     <div id="title">
@@ -102,7 +102,10 @@
       </section>
       <aside>
         <div id="menu"></div>
-        <button id="start"></button>
+        <div class="wave-actions">
+          <button id="start"></button>
+          <div id="powers" role="group" aria-label="Picnic Powers"></div>
+        </div>
       </aside>
     </main>
     <dialog id="result">
@@ -148,6 +151,11 @@
           Replaying a stage keeps its original level limit.
         </li>
         <li>
+          During a wave, tap ❄ Sugar Blizzard from stage 18 to freeze enemies
+          or ⚡ Berry Frenzy from stage 24 to fire faster. Watch the countdown
+          before using a power again. Boss shields show which attack is weaker.
+        </li>
+        <li>
           Tap Demolish to free the pad and get back a quarter of the original
           cost. Upgrades don't count toward the refund.
         </li>
@@ -162,6 +170,9 @@
       <h2>Defenders</h2>
       <p>Level 4 unlocks on stage 15. From stage 21, each defender can evolve at level 5.</p>
       <div id="defenders"></div>
+      <h2>Picnic Powers</h2>
+      <p>❄ Sugar Blizzard · Stage 18 · 150 drops<br>Freeze enemies already on the trail for 2 seconds. Recharge in 25 seconds.</p>
+      <p>⚡ Berry Frenzy · Stage 24 · 200 drops<br>Everyone fires 50% faster for 8 seconds. Recharge in 30 seconds.</p>
       <h2>Enemies</h2>
       <div id="enemies"></div>
     </dialog>
