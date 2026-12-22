@@ -11,8 +11,8 @@
     <link rel="icon" href="/sugar-guard/icons/icon-192.png" />
     <link rel="apple-touch-icon" href="/sugar-guard/icons/apple-touch-icon.png" />
     <title>Sugar Guard</title>
-    <script type="module" crossorigin src="/sugar-guard/assets/index-Q06POPmr.js"></script>
-    <link rel="stylesheet" crossorigin href="/sugar-guard/assets/index-BafXyG8o.css">
+    <script type="module" crossorigin src="/sugar-guard/assets/index-BCODSnJU.js"></script>
+    <link rel="stylesheet" crossorigin href="/sugar-guard/assets/index-DvtKmL4c.css">
   </head>
   <body>
     <div id="title">
@@ -21,7 +21,10 @@
         <h1>Sugar <b>Guard</b></h1>
       </div>
       <div class="chooser">
-        <h2 id="count" aria-live="polite"></h2>
+        <div class="map-heading">
+          <h2 id="count" aria-live="polite"></h2>
+          <button id="openShop" aria-haspopup="dialog">Candy Shop <span id="wallet"></span></button>
+        </div>
         <div id="stageMap" role="region" aria-label="Stage map" tabindex="0">
           <div id="stages"></div>
         </div>
@@ -33,6 +36,17 @@
       </div>
       <span id="version"></span>
     </div>
+    <dialog class="reference" id="shop" aria-labelledby="shopTitle">
+      <form method="dialog">
+        <h3 id="shopTitle">Candy Shop</h3>
+        <button aria-label="Close shop">×</button>
+      </form>
+      <div id="balance" aria-live="polite"></div>
+      <p>Win a stage for 5 Candy Stars. First wins earn 15 extra! Dress up your team for fun. All looks play the same.</p>
+      <div id="items"></div>
+      <h3>Achievements</h3>
+      <div id="achievements"></div>
+    </dialog>
     <dialog id="settings" aria-labelledby="settingsTitle">
       <form method="dialog">
         <button class="close" aria-label="Close settings">×</button>
@@ -135,7 +149,9 @@
         and follow the arrows to find each exit. At crossings, enemies go
         straight ahead.
       </p>
+      <p>Spend your drops during battle. They reset each run. Earn Candy Stars for wins and achievements. Visit the Candy Shop to change how your team looks.</p>
       <ol>
+        <li>From stage 15, Mochi Panda hunts Giants. From stage 21, build Honey Bee near attackers to speed them up. Only the strongest Bee nearby counts.</li>
         <li>
           Tap a + pad and a defender in either order. You start with 150 Sugar
           Drops.
