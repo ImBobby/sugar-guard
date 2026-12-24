@@ -1,12 +1,12 @@
-const version = '6K6cJm75L8yhwsU7h7X7cXjYvYFD97dQgaZa8L3Ws4I='
+const version = '2YnIaF32FYsRRxgtVzj3kGaGEBuXZbyPB+VANHOU2gY='
 const assets = [
   [
-    "assets/index-BYuNnVrX.js",
-    "sha256-/rUqhQ/k3gFAk6zMrknWcvCfzUv7M1k+VzGCq9HY8B8="
+    "assets/index-BfbPhXQM.css",
+    "sha256-5BpjqaDisdSD08fROiAbeoe91GrMJQA9Xl72/gyoLbY="
   ],
   [
-    "assets/index-F1pB0gVB.css",
-    "sha256-IgjkBZ2+ZE+JRFtvQ3YN53l+ni2uBNJIU6iIh3bBObY="
+    "assets/index-oRzTDKCa.js",
+    "sha256-Y2t2IyndmyOGSyqktiUfzBPZlWxs6geguQtTY/aM21g="
   ],
   [
     "fredoka-latin-700-normal.woff2",
@@ -30,7 +30,7 @@ const assets = [
   ],
   [
     "index.html",
-    "sha256-peIu4vV6PTmK2qYhAXk7BO8UUYbWhJvdEKg1DPshJXw="
+    "sha256-1Wjz/f1imV1kED1BgVUjBy+KY8oxKi0Of54AsPJTJ1E="
   ],
   [
     "manifest.json",
@@ -39,6 +39,10 @@ const assets = [
   [
     "nunito-latin-700-normal.woff2",
     "sha256-+okwC5u7O9D2DWmRqgVZZdmOLMyie/hoj+DDnNx5aEY="
+  ],
+  [
+    "sounds.pack",
+    "sha256-RgfuIIoPQnEmABmTuSNDbervhC6PoEyvyvvNWogXCnM="
   ]
 ]
 
