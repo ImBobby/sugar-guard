@@ -1,12 +1,12 @@
-const version = 'DvN4gJ0ZSzJHB556ZjtzyyP7gHXcfHQLtaukWpB2B34='
+const version = 'v7DMmtpiu49XkLeD8pdYQ4uE/ivGffTzr0VKDXuHnPM='
 const assets = [
   [
-    "assets/index-BZjSoaZw.css",
-    "sha256-Sr777LGYZ+Iy3GboeYLnjShrlhE4+zlD/9E9nL0FV0k="
+    "assets/index-BJWCq9t_.js",
+    "sha256-x6kQVzaBsbCkYaxK2+l+zPknQXLUKOZX8Z8XOA26f0g="
   ],
   [
-    "assets/index-DVpZIzfc.js",
-    "sha256-ISo3/iEpdcttm6UIXxViTxlP4iL73XeYL7/RyKHJ898="
+    "assets/index-BuN34J9f.css",
+    "sha256-2k/m46Rwxt1Kg05UgCmPFAFIvjgThf1pC5NYb/rqzcE="
   ],
   [
     "fredoka-latin-700-normal.woff2",
@@ -30,7 +30,7 @@ const assets = [
   ],
   [
     "index.html",
-    "sha256-tJiItWYpAgDmpY/cvjAl9y96wmfkK6VHT2Wx8zwMlqE="
+    "sha256-F4QW3yh56KsRFcRgXwg2FAEoUNWtAQdjaF/la7K24/g="
   ],
   [
     "manifest.json",
