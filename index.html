@@ -11,8 +11,8 @@
     <link rel="icon" href="/sugar-guard/icons/icon-192.png" />
     <link rel="apple-touch-icon" href="/sugar-guard/icons/apple-touch-icon.png" />
     <title>Sugar Guard</title>
-    <script type="module" crossorigin src="/sugar-guard/assets/index-9jcwPdDI.js"></script>
-    <link rel="stylesheet" crossorigin href="/sugar-guard/assets/index-Sn2j-1XV.css">
+    <script type="module" crossorigin src="/sugar-guard/assets/index-C7BvAIAu.js"></script>
+    <link rel="stylesheet" crossorigin href="/sugar-guard/assets/index-Clpd7JlF.css">
   </head>
   <body>
     <div id="title">
@@ -20,21 +20,24 @@
         <div id="friends"></div>
         <h1>Sugar <b>Guard</b></h1>
       </div>
-      <div class="chooser">
-        <div class="map-heading">
-          <h2 id="count" aria-live="polite"></h2>
-          <button id="openShop" aria-haspopup="dialog">Candy Shop <span id="wallet"></span></button>
-        </div>
-        <div id="stageMap" role="region" aria-label="Stage map" tabindex="0">
-          <div id="stages"></div>
-        </div>
-        <div class="home-actions">
-          <button id="help" aria-haspopup="dialog">How to play</button>
-          <button id="encyclopediaButton" aria-haspopup="dialog">Encyclopedia</button>
-          <button id="settingsButton" aria-haspopup="dialog">Settings</button>
-        </div>
+      <span id="wallet" role="img"></span>
+      <div class="home-actions">
+        <button id="play">Play</button>
+        <button id="openShop" aria-haspopup="dialog">Candy Shop</button>
+        <button id="help" aria-haspopup="dialog">How to play</button>
+        <button id="encyclopediaButton" aria-haspopup="dialog">Encyclopedia</button>
+        <button id="settingsButton" aria-haspopup="dialog">Settings</button>
       </div>
       <span id="version"></span>
+    </div>
+    <div id="chooser" hidden>
+      <div class="map-heading">
+        <button id="mapBack">‹ Back</button>
+        <h2 id="count" aria-live="polite"></h2>
+      </div>
+      <div id="stageMap" role="region" aria-label="Stage map" tabindex="0">
+        <div id="stages"></div>
+      </div>
     </div>
     <dialog class="reference" id="shop" aria-labelledby="shopTitle">
       <form method="dialog">
