@@ -11,8 +11,8 @@
     <link rel="icon" href="/sugar-guard/icons/icon-192.png" />
     <link rel="apple-touch-icon" href="/sugar-guard/icons/apple-touch-icon.png" />
     <title>Sugar Guard</title>
-    <script type="module" crossorigin src="/sugar-guard/assets/index-B9yDFPIk.js"></script>
-    <link rel="stylesheet" crossorigin href="/sugar-guard/assets/index-drwRYR6D.css">
+    <script type="module" crossorigin src="/sugar-guard/assets/index-Dmv8cJel.js"></script>
+    <link rel="stylesheet" crossorigin href="/sugar-guard/assets/index-D9X4qmoL.css">
   </head>
   <body>
     <div id="title">
@@ -127,6 +127,32 @@
         </div>
       </aside>
     </main>
+    <dialog id="story" aria-labelledby="storyTitle" closedby="none">
+      <div id="storySky" aria-hidden="true"></div>
+      <div class="chapter">
+        <small id="storyBook"></small>
+        <h3 id="storyTitle"></h3>
+      </div>
+      <div class="storyPanel">
+        <div id="speech" aria-live="polite" aria-atomic="true">
+          <div id="storyProp" aria-hidden="true"></div>
+          <strong id="speaker"></strong>
+          <p id="line"></p>
+        </div>
+        <div class="cast" aria-hidden="true">
+          <div id="leftActor"></div>
+          <div id="rightActor"></div>
+        </div>
+      </div>
+      <div class="storyActions">
+        <button id="previewEnding" hidden>Preview ending</button>
+        <button id="skipStory" hidden>Skip</button>
+        <div id="pagination">
+          <span id="pageNumber"></span>
+          <button id="advance">Next</button>
+        </div>
+      </div>
+    </dialog>
     <dialog id="result" closedby="none">
       <div id="face"></div>
       <h3></h3>
