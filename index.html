@@ -11,8 +11,8 @@
     <link rel="icon" href="/sugar-guard/icons/icon-192.png" />
     <link rel="apple-touch-icon" href="/sugar-guard/icons/apple-touch-icon.png" />
     <title>Sugar Guard</title>
-    <script type="module" crossorigin src="/sugar-guard/assets/index-Dmv8cJel.js"></script>
-    <link rel="stylesheet" crossorigin href="/sugar-guard/assets/index-D9X4qmoL.css">
+    <script type="module" crossorigin src="/sugar-guard/assets/index-DJ5lBHyo.js"></script>
+    <link rel="stylesheet" crossorigin href="/sugar-guard/assets/index-D7VcBd3K.css">
   </head>
   <body>
     <div id="title">
@@ -73,10 +73,6 @@
       <div id="scenery"></div>
       <header>
         <div id="stats">
-          <div aria-label="Strawberries">
-            <svg id="strawberryIcon" viewBox="0 0 44 44" aria-hidden="true"></svg>
-            <span id="strawberries"></span>
-          </div>
           <div aria-label="Sugar Drops">
             <svg viewBox="0 0 40 40">
               <path
@@ -106,13 +102,17 @@
             <span id="stageNumber"></span><span id="stage"></span> · <span>W<span class="wave-suffix">ave</span></span> <span id="wave"></span>
           </div>
         </div>
-        <div id="challenge" role="status" hidden></div>
+        <div id="conditions">
+          <div id="challenge" role="status" hidden></div>
+          <span id="forecast" hidden></span>
+        </div>
         <nav>
           <button id="speed" aria-label="Toggle speed">1×</button
           ><button id="pause" aria-label="Pause"><i></i><i></i></button>
         </nav>
       </header>
       <section>
+        <span id="basketHealth" role="status"></span>
         <div id="board">
           <div id="map"></div>
           <div id="canvas"></div>
@@ -122,6 +122,7 @@
       <aside>
         <div id="menu"></div>
         <div class="wave-actions">
+          <button id="rod" hidden>⚡ Rod · 75</button>
           <button id="start"></button>
           <div id="powers" role="group" aria-label="Picnic Powers"></div>
         </div>
@@ -190,6 +191,10 @@
           rule, you can still win and try for the star next time. Pause to see details.
         </p>
         <p>Spend your drops during battle. They reset each run. Earn Candy Stars for wins and achievements. Visit the Candy Shop to change how your team looks.</p>
+        <h3>World 2 · The Drowned Kingdom</h3>
+        <p>Win stage 50 and tap Sail east at the end of the trail. Sail home beside stage 51 takes you back. Otter joins at 51, Penguin at 61 and Axolotl at 71. Try Otter and Bear together for 140 drops.</p>
+        <p>Wave-marked pads deal 20% more damage while dry. Watch the forecast. High tide stops shoreline defenders for 12 seconds, or 16 seconds on stage 58. Otter can fire underwater. Use the other pads for high ground.</p>
+        <p>Blue arrows speed enemies up. Purple arrows slow them down. Silhouettes are diving enemies. Otter reveals them. Lightning marks pads three seconds before disabling defenders for four seconds. Buy a rod between waves where available to redirect one strike. Axolotl cuts disables in half.</p>
         <ol>
           <li>From stage 15, Mochi Panda hunts Giants. From stage 21, build Honey Bee near attackers to speed them up. Only the strongest Bee nearby counts.</li>
           <li>
@@ -201,7 +206,7 @@
             more drops.
           </li>
           <li>
-            Tap a defender to see its range and upgrade it, even during waves.
+            Tap a defender to see its range and upgrade it, even during waves. Tap the map to close its controls or another defender to switch.
             Stages 1–14 let you reach level 3. Level 4 unlocks on stage 15.
             From stage 21, tap Evolve to reach level 5 and gain a special attack.
             Replaying a stage keeps its original level limit.
@@ -225,7 +230,7 @@
           <li>Between waves, tap a cookie and check the arrows. Block a branch for 50 drops. Move or lift your cookie for free. The Gingerbread Golem breaks one cookie!</li>
           <li>Honey slows enemies. Ice speeds them up. Clear leaves for 100 drops before building. In the marsh, look for the wooden bridge each wave.</li>
         </ol>
-        <p>Open the Encyclopedia on the home screen for upgrade costs, special attacks and enemy rewards.</p>
+        <p>Open the Encyclopedia on the home screen for stats by level, upgrade costs, special attacks and enemy rewards.</p>
       </div>
     </dialog>
     <dialog class="reference" id="encyclopedia" aria-labelledby="encyclopediaTitle">
@@ -233,12 +238,23 @@
         <h3 id="encyclopediaTitle">Encyclopedia</h3>
         <button aria-label="Close encyclopedia">×</button>
       </form>
+      <div class="filters"><button id="bookWest">World 1</button><button id="bookEast">World 2</button></div>
       <h2>Defenders</h2>
       <p>Level 4 unlocks on stage 15. From stage 21, each defender can evolve at level 5.</p>
+      <p>Drops show the price to build at level 1 or upgrade to each new level. Stats are shown before bonuses. Fewer seconds per shot means faster attacks.</p>
       <div id="defenders"></div>
-      <h2>Picnic Powers</h2>
+      <div id="picnic"><h2>Picnic Powers</h2>
       <p>❄ Sugar Blizzard · Stage 18 · 150 drops<br>Freeze enemies already on the trail for 2 seconds. Recharge in 25 seconds.</p>
       <p>⚡ Berry Frenzy · Stage 24 · 200 drops<br>Everyone fires 50% faster for 8 seconds. Recharge in 30 seconds.</p>
+      </div>
+      <div id="oceanGuide" hidden>
+        <h2>Reading the sea</h2>
+        <p>Blue rings mark shoreline pads. Dry pads with rings deal 20% extra damage. Rising water gives five seconds of warning during waves. High tide blocks building there.</p>
+        <p>Blue currents speed up enemies by 60%. Purple currents slow them by 40%. Lightning disables for four seconds. Spend 75 drops on a rod to divert the next strike.</p>
+        <h2>Expedition powers</h2>
+        <p>🌊 Ebb Tide · Stage 55 · 150 drops<br>Drain the shore for 8 seconds. Recharge in 30 seconds.</p>
+        <p>🐚 Ocean’s Blessing · Stage 75 · 200 drops<br>Restore defenders, reveal divers and gain 25% attack speed for 8 seconds. Recharge in 35 seconds.</p>
+      </div>
       <h2>Enemies</h2>
       <div id="enemies"></div>
     </dialog>
