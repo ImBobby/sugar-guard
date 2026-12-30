@@ -1,8 +1,8 @@
-const version = 'ug7jlBn6jrRyhtJiQ8bJwukS1TGbbkakw0fdqlsWjXY='
+const version = 'ZuKcpYzu+ENcRlbHmi93XrLcmiEh3zXxYp5/hiC13Zw='
 const assets = [
   [
-    "assets/index-5JUmZq7P.js",
-    "sha256-8COGtJaTJ88CZOJGBqM8Sd0SA3nWNW1Y9s4VgXJY+Ig="
+    "assets/index-ChIHNlMd.js",
+    "sha256-yFgO43JILd5oHfgEXMM2gjeMESyj7JWvcLV7CK959kQ="
   ],
   [
     "assets/index-D7VcBd3K.css",
@@ -30,7 +30,7 @@ const assets = [
   ],
   [
     "index.html",
-    "sha256-ACW3H8BfpqgFuw4vhyRDv3re4EyBCj5JR/LazIn2KHg="
+    "sha256-hplygvoBQCt32xfECrxKzHcSMkXiCjb5mh2mJ3LP1y4="
   ],
   [
     "manifest.json",
