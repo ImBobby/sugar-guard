@@ -11,8 +11,8 @@
     <link rel="icon" href="/sugar-guard/icons/icon-192.png" />
     <link rel="apple-touch-icon" href="/sugar-guard/icons/apple-touch-icon.png" />
     <title>Sugar Guard</title>
-    <script type="module" crossorigin src="/sugar-guard/assets/index-znZatJyW.js"></script>
-    <link rel="stylesheet" crossorigin href="/sugar-guard/assets/index-CarEMC45.css">
+    <script type="module" crossorigin src="/sugar-guard/assets/index-DMvMaTaE.js"></script>
+    <link rel="stylesheet" crossorigin href="/sugar-guard/assets/index-BJNhdxuE.css">
   </head>
   <body>
     <div id="title">
@@ -166,10 +166,10 @@
       <p id="tipAdvice"></p>
       <form method="dialog"><button id="tipContinue" autofocus>Got it!</button></form>
     </dialog>
-    <dialog id="result" closedby="none">
+    <dialog id="result" closedby="none" aria-labelledby="resultTitle">
       <div id="face"></div>
-      <h3></h3>
-      <p></p>
+      <h3 id="resultTitle"></h3>
+      <div id="resultMessage"></div>
       <button id="next" hidden>Next stage</button>
       <button id="resume" hidden>Resume</button>
       <button id="again"></button>
@@ -187,9 +187,8 @@
           Protect three strawberries through all the waves. You start with five
           waves per stage. Stage 15 brings seven waves, and stage 21 brings
           eight. Stages 31–50 have ten waves. Keep at least one strawberry to
-          win! Each strawberry you save earns one star. Save all three for three
-          stars! Lose all three and the game ends. The map shows your best
-          rating for each stage.
+          win! Lose all three and the game ends. The map shows the most
+          strawberries you’ve saved on each stage.
         </p>
         <p>
           Beat each stage to unlock the next. The gold ring marks your last
@@ -198,7 +197,7 @@
           straight ahead.
         </p>
         <p>
-          Earn three stars on a stage to unlock its Red Star Challenge.
+          Save all three strawberries on a stage to unlock its Red Star Challenge.
           Replay it and win while following the rule to earn a permanent red star on
           the map. One strawberry is enough! Limits count defenders on the field
           at the same time. Swap them freely within the limit. If you break the
@@ -260,7 +259,7 @@
       <div class="filters"><button id="bookWest">World 1</button><button id="bookEast">World 2</button></div>
       <div class="menu-content" id="bookContent" tabindex="0">
       <h2>Defenders</h2>
-      <p>Level 4 unlocks on stage 15. From stage 21, each defender can evolve at level 5.</p>
+      <p id="levelUnlocks">Level 4 unlocks on stage 15. From stage 21, each defender can evolve at level 5.</p>
       <p>Drops show the price to build at level 1 or upgrade to each new level. Stats are shown before bonuses. Fewer seconds per shot means faster attacks.</p>
       <div id="defenders"></div>
       <div id="picnic"><h2>Picnic Powers</h2>
