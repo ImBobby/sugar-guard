@@ -11,8 +11,8 @@
     <link rel="icon" href="/sugar-guard/icons/icon-192.png" />
     <link rel="apple-touch-icon" href="/sugar-guard/icons/apple-touch-icon.png" />
     <title>Sugar Guard</title>
-    <script type="module" crossorigin src="/sugar-guard/assets/index-Bq0lV-jd.js"></script>
-    <link rel="stylesheet" crossorigin href="/sugar-guard/assets/index-CpnjZ7U0.css">
+    <script type="module" crossorigin src="/sugar-guard/assets/index-znZatJyW.js"></script>
+    <link rel="stylesheet" crossorigin href="/sugar-guard/assets/index-CarEMC45.css">
   </head>
   <body>
     <div id="title">
@@ -42,18 +42,21 @@
     <dialog class="reference" id="shop" aria-labelledby="shopTitle">
       <form method="dialog">
         <h3 id="shopTitle">Candy Shop</h3>
+        <div id="balance" aria-live="polite"></div>
         <button aria-label="Close shop">×</button>
       </form>
-      <div id="balance" aria-live="polite"></div>
-      <p>Win a stage for 5 Candy Stars. First wins earn 15 extra! Dress up your team for fun. All looks play the same.</p>
-      <div id="items"></div>
-      <h3>Achievements</h3>
-      <div id="achievements"></div>
+      <div id="shopTabs" role="group" aria-label="Candy Shop sections">
+        <button>Seasons</button><button>Year-round</button><button>Owned</button><button>Earn</button>
+      </div>
+      <div class="menu-content" id="shopContent" tabindex="0"></div>
     </dialog>
-    <dialog id="settings" aria-labelledby="settingsTitle">
-      <form method="dialog">
-        <button class="close" aria-label="Close settings">×</button>
+    <dialog class="reference" id="settings" aria-labelledby="settingsTitle">
+      <form method="dialog" id="settingsHeader">
         <h3 id="settingsTitle">Settings</h3>
+        <button class="close" aria-label="Close settings">×</button>
+      </form>
+      <div class="menu-content" id="settingsContent" tabindex="0">
+        <div class="preferences">
         <fieldset>
           <legend>Game view</legend>
           <label>
@@ -66,8 +69,9 @@
           </label>
         </fieldset>
         <div id="sound"></div>
-        <button class="done">Done</button>
-      </form>
+        </div>
+        <button class="done" form="settingsHeader">Done</button>
+      </div>
     </dialog>
     <main hidden>
       <div id="scenery"></div>
@@ -176,7 +180,9 @@
         <h3 id="instructions">How to play</h3>
         <button aria-label="Close guide">×</button>
       </form>
-      <div class="guide-content" tabindex="0" role="region" aria-labelledby="instructions">
+      <div class="menu-content guide-content" tabindex="0" role="region" aria-labelledby="instructions">
+        <div class="lessons">
+        <article><h3>Getting started</h3>
         <p>
           Protect three strawberries through all the waves. You start with five
           waves per stage. Stage 15 brings seven waves, and stage 21 brings
@@ -198,11 +204,9 @@
           at the same time. Swap them freely within the limit. If you break the
           rule, you can still win and try for the star next time. Pause to see details.
         </p>
-        <p>Spend your drops during battle. They reset each run. Earn Candy Stars for wins and achievements. Visit the Candy Shop to change how your team looks.</p>
-        <h3>World 2 · The Drowned Kingdom</h3>
-        <p>Win stage 50 and tap Sail east at the end of the trail. Sail home beside stage 51 takes you back. Otter joins at 51, Penguin at 61 and Axolotl at 71. Try Otter and Bear together for 140 drops.</p>
-        <p>Wave-marked pads deal 20% more damage while dry. Watch the forecast. High tide stops shoreline defenders for 12 seconds, or 16 seconds on stage 58. Only Otter can be placed underwater. Ocean Affinity gives shoreline Otters 25% extra damage while dry. Underwater they deal 50% extra damage and fire 20% faster. Use the other pads for high ground.</p>
-        <p>Blue arrows speed enemies up. Purple arrows slow them down. Silhouettes are diving enemies. Otter reveals them. Lightning marks pads three seconds before disabling defenders for four seconds. Buy a rod between waves where available to redirect one strike. Axolotl cuts disables in half.</p>
+        <p>Spend your drops during battle. They reset each run. Earn Candy Stars for first wins, ratings, challenges and achievements. Visit the Candy Shop to change how your team looks.</p>
+        </article>
+        <article><h3>Battle tips</h3>
         <ol>
           <li>From stage 15, Mochi Panda hunts Giants. From stage 21, build Honey Bee near attackers to speed them up. Only the strongest Bee nearby counts.</li>
           <li>
@@ -239,6 +243,13 @@
           <li>Honey slows enemies. Ice speeds them up. Clear leaves for 100 drops before building. In the marsh, look for the wooden bridge each wave.</li>
         </ol>
         <p>Open the Encyclopedia on the home screen for stats by level, upgrade costs, special attacks and enemy rewards.</p>
+        </article>
+        <article><h3>World 2 · The Drowned Kingdom</h3>
+        <p>Win stage 50 and tap Sail east at the end of the trail. Sail home beside stage 51 takes you back. Otter joins at 51, Penguin at 61 and Axolotl at 71. Try Otter and Bear together for 140 drops.</p>
+        <p>Wave-marked pads deal 20% more damage while dry. Watch the forecast. High tide stops shoreline defenders for 12 seconds, or 16 seconds on stage 58. Only Otter can be placed underwater. Ocean Affinity gives shoreline Otters 25% extra damage while dry. Underwater they deal 50% extra damage and fire 20% faster. Use the other pads for high ground.</p>
+        <p>Blue arrows speed enemies up. Purple arrows slow them down. Silhouettes are diving enemies. Otter reveals them. Lightning marks pads three seconds before disabling defenders for four seconds. Buy a rod between waves where available to redirect one strike. Axolotl cuts disables in half.</p>
+        </article>
+        </div>
       </div>
     </dialog>
     <dialog class="reference" id="encyclopedia" aria-labelledby="encyclopediaTitle">
@@ -247,6 +258,7 @@
         <button aria-label="Close encyclopedia">×</button>
       </form>
       <div class="filters"><button id="bookWest">World 1</button><button id="bookEast">World 2</button></div>
+      <div class="menu-content" id="bookContent" tabindex="0">
       <h2>Defenders</h2>
       <p>Level 4 unlocks on stage 15. From stage 21, each defender can evolve at level 5.</p>
       <p>Drops show the price to build at level 1 or upgrade to each new level. Stats are shown before bonuses. Fewer seconds per shot means faster attacks.</p>
@@ -265,6 +277,7 @@
       </div>
       <h2>Enemies</h2>
       <div id="enemies"></div>
+      </div>
     </dialog>
   </body>
 </html>
