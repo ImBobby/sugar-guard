@@ -11,8 +11,8 @@
     <link rel="icon" href="/sugar-guard/icons/icon-192.png" />
     <link rel="apple-touch-icon" href="/sugar-guard/icons/apple-touch-icon.png" />
     <title>Sugar Guard</title>
-    <script type="module" crossorigin src="/sugar-guard/assets/index-Dx-Sxxp0.js"></script>
-    <link rel="stylesheet" crossorigin href="/sugar-guard/assets/index-B3tk1t3W.css">
+    <script type="module" crossorigin src="/sugar-guard/assets/index-BHSe8CUO.js"></script>
+    <link rel="stylesheet" crossorigin href="/sugar-guard/assets/index-BqEa16cK.css">
   </head>
   <body>
     <div id="title">
@@ -23,7 +23,7 @@
       <button id="wallet" aria-haspopup="dialog"></button>
       <div class="home-actions">
         <button id="play">Play</button>
-        <button id="openShop" aria-haspopup="dialog">Candy Shop</button>
+        <button id="openBook" aria-haspopup="dialog">Storybook</button>
         <button id="help" aria-haspopup="dialog">How to play</button>
         <button id="encyclopediaButton" aria-haspopup="dialog">Encyclopedia</button>
         <button id="settingsButton" aria-haspopup="dialog">Settings</button>
@@ -132,6 +132,16 @@
         </div>
       </aside>
     </main>
+    <dialog class="reference" id="library" aria-labelledby="bookTitle">
+      <form method="dialog">
+        <h3 id="bookTitle">Storybook</h3>
+        <button aria-label="Close Storybook">×</button>
+      </form>
+      <div class="menu-content">
+        <nav id="volumes" aria-label="Story worlds"></nav>
+        <section id="contents"></section>
+      </div>
+    </dialog>
     <dialog id="story" aria-labelledby="storyTitle" closedby="none">
       <div id="storySky" aria-hidden="true"></div>
       <div class="chapter">
@@ -153,6 +163,7 @@
         <button id="previewEnding" hidden>Preview ending</button>
         <button id="skipStory" hidden>Skip</button>
         <div id="pagination">
+          <button id="previousPage" hidden>Previous</button>
           <span id="pageNumber"></span>
           <button id="advance">Next</button>
         </div>
